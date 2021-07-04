@@ -111,7 +111,10 @@ Now, you need to actually use your new lynxfall backends with your application. 
 # In the beginning of your code
 
 from lynxfall.rabbit.client import RabbitClient
-from lynxfall.rabbit.client.core import rmq_add_task
+from lynxfall.rabbit.client.core import add_rmq_task
 RabbitClient.setup(worker_key, redis, rabbit)
 
+# To run a task
+
+await add_rmq_task(queue_name: str, data: dict, **meta)
 ```
