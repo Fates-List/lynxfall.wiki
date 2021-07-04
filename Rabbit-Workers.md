@@ -100,7 +100,7 @@ The backend coroutine is your actual tasks code and Config should be updated acc
 
 ##### Default Admin Backend
 
-By default, lynxfall provides an admin backend for debugging and running arbitrary code and this may not be wanted in production. To disable it, add ``prod = True`` to the run function in your launcher
+By default, lynxfall provides an admin backend for debugging and running arbitrary code and this may not be wanted in production. To disable it, add ``monitor = False`` to the run function in your launcher. Note that a planned lynx monitoring daemon will require this backend to be on (monitor set to the default True).
 
 #### Adding new tasks
 
