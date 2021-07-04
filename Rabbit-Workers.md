@@ -69,7 +69,7 @@ state - this contains the worker state. It is a singleton (meaning only one inst
 
 #### Tasks
 
-Now that we know how to launch our worker, let’s make some actual tasks for it:
+Now that we know how to launch our worker, let’s make some actual tasks for it. To do so, make a file in the backend/tasks folder you provided in your launcher called task_name.py and put the following in it:
 
 ```py
 
