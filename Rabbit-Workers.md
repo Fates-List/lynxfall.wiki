@@ -65,4 +65,14 @@ on_prepare - the function (coroutine) that is called in right after all backends
 
 on_stop - the function (coroutine) that is called when the worker disconnects so you can close db connections. Note than redis and rabbitmq is already closed for you after on_stop is called
 
-state - this contains the worker state. It is a singleton (meaning only one instance of it) and it carries all state for the worker including worker keys etc. All tasks are given state as the first argument
+state - this contains the worker state. It is a singleton (meaning only one instance of it) and it carries all state for the worker including worker keys etc. All tasks are given state as the first argument (in the backend coroutine)
+
+#### Tasks
+
+Now that we know how to launch our worker, let’s make some actual tasks for it:
+
+```py
+
+async def backend(state, json, **kwargs):
+
+```
