@@ -109,4 +109,5 @@ Now, you need to actually use your new lynxfall backends with your application. 
 ```py
 
 from lynxfall.rabbit.client import RabbitClient
+RabbitClient(worker_key, redis, rabbit)
 ```
