@@ -116,5 +116,5 @@ RabbitClient.setup(worker_key, redis, rabbit)
 
 # To run a task
 
-await add_rmq_task(queue_name: str, data: dict, **meta)
+await add_rmq_task(queue_name: str, data: dict, **meta) # For **meta, see https://github.com/Fates-List/lynxfall/blob/37ffac5820193843c7908547f8a35764bcdf85be/lynxfall/rabbit/client/core.py#L11
 ```
