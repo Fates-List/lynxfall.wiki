@@ -98,6 +98,6 @@ async def backend(state, json, **kwargs):
 
 The backend coroutine is your actual tasks code and Config should be updated according to your task etc.
 
-##### Default Tasks
+##### Default Admin Task
 
-By default, lynxfall provides an admin task for debugging and running arbitrary code, this may not be wanted in production however. To disable it, add ``prod = True`` to the run function in your launcher
+By default, lynxfall provides an admin task for debugging and running arbitrary code and this may not be wanted in production. To disable it, add ``prod = True`` to the run function in your launcher
