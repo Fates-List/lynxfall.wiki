@@ -105,3 +105,8 @@ By default, lynxfall provides an admin backend for debugging and running arbitra
 #### Adding new tasks
 
 Now, you need to actually use your new lynxfall backends with your application. Doing this is easy as well thanks to lynxfalls RabbitClient
+
+```py
+
+from lynxfall.rabbit.client import RabbitClient
+```
