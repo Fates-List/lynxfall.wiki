@@ -91,7 +91,7 @@ class Config:
     ackall = False # Whether to ack all messages sent
     pre = None # What prehooks to run. These functions must be async, take no arguments and are run during worker start right before on_prepare is called
 
-async def backend(state, json, *, **kwargs):
+async def backend(state, json, **kwargs):
     """The actual code for your task"""
     pass
 ```
