@@ -73,6 +73,24 @@ Now that we know how to launch our worker, let’s make some actual tasks for it
 
 ```py
 
-async def backend(state, json, **kwargs):
+from lynxfall.rabbit.core import *  # Critical import, this imports a lot of rabbitmq worker functions here
 
+"""
+State builtins (in the state parameter)
+    - stats (lynxfall stats class)
+    - rabbit (RabbitMQ connection)
+    - redis (Redis connection)
+"""
+
+"""Main config class"""
+
+class Config:
+    queue = "queue_name" # Name of the queue that will call this on new task
+    name = "Friendly Name" # Firendly name to use, displayed during worker start
+    description = "Lorem ipsum..." # Description to use, hidden right now, but may be used in future
+    ackall = False # Whether to ack all messages sent
+    pre = None # What prehooks to run. These functions must be async, take no arguments and are run during worker start right before on_prepare is called
+
+async def backend(state, json, *, **kwargs):
+    pass
 ```
