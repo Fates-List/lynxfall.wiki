@@ -11,7 +11,7 @@ Creating a worker requires you to do three things:
 2) Actual tasks (called backends on Lynxfall) for your worker to run
 3) Add tasks to it using add_rmq_task
 
-The below sections will deal with creating these two things.
+The below sections will deal with creating these three things.
 
 #### The Launcher File
 
@@ -85,7 +85,7 @@ State builtins (in the state parameter)
 """Main config class"""
 
 class Config:
-    queue = "queue_name" # Name of the queue that will call this on new task
+    queue = "queue_name" # Name of the queue that will call this task
     name = "Friendly Name" # Firendly name to use, displayed during worker start
     description = "Lorem ipsum..." # Description to use, hidden right now, but may be used in future
     ackall = False # Whether to ack all messages sent
@@ -95,3 +95,5 @@ async def backend(state, json, **kwargs):
     """The actual code for your task"""
     pass
 ```
+
+The backend coroutine is your actual tasks code and Config should be update according to your task
