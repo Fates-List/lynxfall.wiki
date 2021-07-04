@@ -111,7 +111,9 @@ Now, you need to actually use your new lynxfall backends with your application. 
 # In the beginning of your code
 
 from lynxfall.rabbit.client import RabbitClient
-from lynxfall.rabbit.client.core import add_rmq_task
+
+# add_rmq_task is a fire and forget rmq task, with ret also gets a return from the worker, get ret is to get a return if waiting for return timed out
+from lynxfall.rabbit.client.core import add_rmq_task, add_rmq_task_with_ret, rmq_get_ret
 RabbitClient.setup(worker_key, redis, rabbit)
 
 # To run a task, do this in your code (must be async)
