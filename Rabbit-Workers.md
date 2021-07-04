@@ -37,8 +37,10 @@ async def on_stop(state, logger):
     """Do on stop stuff here"""
     pass
 
-async def on_error(state, logger, message, exc):
+async def on_error(state, logger, message, exc, exc_type, exc_context):
     """Do something in error"""
+    if exc_context == "th_ret_err"):
+        return # This error is an extra error
     logger.exception()
   
 run(
