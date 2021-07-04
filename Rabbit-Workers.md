@@ -114,7 +114,9 @@ from lynxfall.rabbit.client import RabbitClient
 from lynxfall.rabbit.client.core import add_rmq_task
 RabbitClient.setup(worker_key, redis, rabbit)
 
-# To run a task
+# To run a task, do this in your code (must be async)
 
 await add_rmq_task(queue_name: str, data: dict, **meta) # For **meta, see https://github.com/Fates-List/lynxfall/blob/37ffac5820193843c7908547f8a35764bcdf85be/lynxfall/rabbit/client/core.py#L11
 ```
+
+Note that the data dict is made a kwargs
