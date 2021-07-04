@@ -119,4 +119,4 @@ RabbitClient.setup(worker_key, redis, rabbit)
 await add_rmq_task(queue_name: str, data: dict, **meta) # For **meta, see https://github.com/Fates-List/lynxfall/blob/37ffac5820193843c7908547f8a35764bcdf85be/lynxfall/rabbit/client/core.py#L11
 ```
 
-Note that the data dict is made a kwargs
+Note that the data dict is made into keyword arguments for your task
