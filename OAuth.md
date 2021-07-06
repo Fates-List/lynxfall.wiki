@@ -2,4 +2,4 @@ Lynxfall has a oauth implementation as well. In order to use this, you need to h
 
 - Discord
 
-You also need a temp storage system that is supported by Lynxfall (only Redis right now). Redis is recommended for production. Support for dicts as a temp storage may happen in a future release.
+You will need Redis in order to use Lynxfall OAuth. This is needed for storing state and verifying it
